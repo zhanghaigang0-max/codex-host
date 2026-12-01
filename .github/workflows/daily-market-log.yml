@@ -1,10 +1,14 @@
-# GitHub Actions 第一件活：每天自动记一笔英伟达 + QQQ 收盘价
-# 放进仓库 zhanghaigang0-max/codex-host 的 .github/workflows/daily-market-log.yml
-# 不用密钥、不用他自己的电脑、不用 n8n；免费账号额度完全够用。
-# 定时：每周一到周五 23:00 UTC = 周二到周六 07:00 北京时间，美股收盘后跑。
-# 数据源：Stooq 免费公开行情（nvda.us / qqq.us），不用注册、不用 Key。
-# 第一次跑就是测试：点 Actions -> 本工作流 -> Run workflow，绿了就是成了；
-# 要是 Stooq 那边不让 GitHub 的机器抓，日志里会报错，文件不动，不花钱、没损失。
+# GitHub Actions 每日收盘价记录 v2（2026-11-25 修订）
+# 改了什么、为什么：
+# 1. 数据源 Stooq -> Yahoo Finance chart API（query1.finance.yahoo.com，不用 Key）。
+#    原因：11 月 25 日 07:00 那次定时跑确实执行了，但 Stooq 返回的是 HTML 错误页
+#    不是 CSV，旧脚本没校验就把尾行 "</script></body></html>" 写进了 market-log.md。
+# 2. 加了校验：返回的不是合法 JSON、取不到收盘价、NVDA 和 QQQ 日期对不上，
+#    直接报错退出，不提交、不写脏数据（旧脚本是静默写脏数据）。
+# 3. 改记表格行（原来是 ## 日期小节，和 11 月 19、20 日的手写表格对不上），
+#    日期取数据本身的交易日（美东），涨跌幅用前一交易日收盘价算。
+# 4. 幂等：同一天已记过就直接退出，不重复记。
+# 定时不变：每周一到周五 23:00 UTC = 周二到周六 07:00 北京时间，美股收盘后跑。
 name: 每日收盘价记录
 
 on:
@@ -22,15 +26,53 @@ jobs:
       - uses: actions/checkout@v4
       - name: 抓取收盘价并记入文件
         run: |
-          set -e
-          curl -fsSL "https://stooq.com/q/d/l/?s=nvda.us&i=d" -o nvda.csv
-          curl -fsSL "https://stooq.com/q/d/l/?s=qqq.us&i=d" -o qqq.csv
-          {
-            echo "## $(date -u +%Y-%m-%d)"
-            echo "- NVDA: $(tail -n 1 nvda.csv)"
-            echo "- QQQ: $(tail -n 1 qqq.csv)"
-            echo ""
-          } >> market-log.md
+          python3 - <<'PY'
+          import json, urllib.request, datetime
+
+          def series(symbol):
+              url = f"https://query1.finance.yahoo.com/v8/finance/chart/{symbol}?range=5d&interval=1d"
+              req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
+              with urllib.request.urlopen(req, timeout=30) as r:
+                  d = json.load(r)
+              res = d["chart"]["result"][0]
+              rows = []
+              for t, c in zip(res["timestamp"], res["indicators"]["quote"][0]["close"]):
+                  if c is None:
+                      continue
+                  date = datetime.datetime.fromtimestamp(
+                      t, datetime.timezone(datetime.timedelta(hours=-5))
+                  ).date().isoformat()
+                  rows.append((date, round(float(c), 2)))
+              if len(rows) < 2:
+                  raise SystemExit(f"{symbol}: not enough closes, got {rows}")
+              return rows
+
+          nvda = series("NVDA")
+          qqq = series("QQQ")
+          if nvda[-1][0] != qqq[-1][0]:
+              raise SystemExit(f"date mismatch NVDA {nvda[-1][0]} vs QQQ {qqq[-1][0]}")
+          date = nvda[-1][0]
+
+          def pct(s):
+              return (s[-1][1] / s[-2][1] - 1) * 100
+
+          line = (f"| {date} | {nvda[-1][1]:.2f} | {pct(nvda):+.2f}% | "
+                  f"{qqq[-1][1]:.2f} | {pct(qqq):+.2f}% |")
+
+          with open("market-log.md", encoding="utf-8") as f:
+              content = f.read()
+          if f"| {date} |" in content:
+              print(f"{date} already logged, skip")
+              raise SystemExit(0)
+          note = "\n注："
+          if note in content:
+              content = content.replace(note, line + "\n" + note, 1)
+          else:
+              content = content.rstrip("\n") + "\n\n" + line + "\n"
+          with open("market-log.md", "w", encoding="utf-8") as f:
+              f.write(content)
+          print("logged:", line)
+          PY
       - name: 提交回仓库
         run: |
           git config user.name "github-actions[bot]"
