@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>海港工具箱</title>
+<style>
+* { box-sizing: border-box; margin: 0; padding: 0;}
+body { font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; background: #f4f6f8; color: #1c2733; padding: 16px; max-width: 640px; margin: 0 auto;}
+h1 { font-size: 22px; margin: 8px 0 4px;}
+.sub { color: #5b6b7a; font-size: 13px; margin-bottom: 16px;}
+.tabs { display: flex; gap: 8px; margin-bottom: 16px;}
+.tab { flex: 1; padding: 12px 4px; border: 1px solid #cfd8e0; background: #fff; border-radius: 10px; font-size: 15px; cursor: pointer;}
+.tab.active { background: #1677ff; color: #fff; border-color: #1677ff; font-weight: 600;}
+.card { background: #fff; border-radius: 14px; padding: 18px; box-shadow: 0 1px 4px rgba(0,0,0,.06); display: none;}
+.card.active { display: block;}
+label { display: block; font-size: 14px; color: #3d4c5c; margin: 14px 0 6px;}
+label:first-child { margin-top: 0;}
+input, select, textarea { width: 100%; padding: 11px 12px; border: 1px solid #cfd8e0; border-radius: 9px; font-size: 16px; background: #fbfcfd;}
+textarea { min-height: 64px; resize: vertical;}
+.row { display: flex; gap: 10px;}
+.row > div { flex: 1;}
+.check { display: flex; align-items: center; gap: 8px; font-size: 15px; margin-top: 14px;}
+.check input { width: 20px; height: 20px;}
+.btn { width: 100%; padding: 14px; margin-top: 18px; background: #1677ff; color: #fff; border: none; border-radius: 10px; font-size: 17px; font-weight: 600; cursor: pointer;}
+.btn.copy { background: #eef4ff; color: #1677ff;}
+.out { margin-top: 16px; background: #f0f7ff; border: 1px solid #cfe4ff; border-radius: 10px; padding: 14px; font-size: 15px; line-height: 1.7; white-space: pre-wrap; word-break: break-word; display: none;}
+.out.show { display: block;}
+.big { font-size: 24px; font-weight: 700; color: #0b5ed7;}
+.note { font-size: 12.5px; color: #7a8794; margin-top: 12px; line-height: 1.6;}
+.toast { position: fixed; left: 50%; bottom: 28px; transform: translateX(-50%); background: #1c2733; color: #fff; padding: 10px 20px; border-radius: 20px; font-size: 14px; opacity: 0; transition: opacity.25s; pointer-events: none;}
+.toast.show { opacity: 1;}
+</style>
+</head>
+<body>
+<h1>海港工具箱</h1>
+<p class="sub">三个小工具，手机上直接用，不用注册不用登录。</p>
+
+<div class="tabs">
+<button class="tab active" data-t="c1">定价计算器</button>
+<button class="tab" data-t="c2">上架文案</button>
+<button class="tab" data-t="c3">修图提示词</button>
+</div>
+
+<!-- 工具1：Shopee 台湾定价计算器 -->
+<div class="card active" id="c1">
+<div class="row">
+<div>
+<label>成本（元）货价+运费</label>
+<input id="cost" type="number" inputmode="decimal" value="17">
+</div>
+<div>
+<label>目标毛利率 %</label>
+<input id="margin" type="number" inputmode="decimal" value="30">
+</div>
+</div>
+<div class="row">
+<div>
+<label>成交手续费</label>
+<select id="fee">
+<option value="8" selected>8%（常见品类）</option>
+<option value="8.5">8.5%</option>
+</select>
+</div>
+<div>
+<label>汇率 1元=? 台币</label>
+<input id="fx" type="number" inputmode="decimal" value="4.5">
+</div>
+</div>
+<label class="check"><input type="checkbox" id="payfee" checked> 加金流费约 2.5%（卖家实算，未经官方核实）</label>
+<button class="btn" onclick="calc()">算售价</button>
+<div class="out" id="out1"></div>
+<p class="note">按 Shopee 台湾 2026-12-11 新费率：成交手续费按品类（家居收纳是 8% 还是 8.5% 以卖家中心为准）；免运方案一 6.5% 已含在内；大促日另加 4%。小件选免运方案一，别选方案二（每单 NT$65）。汇率按最新行情自己改。</p>
+</div>
+
+<!-- 工具2：商品上架文案生成器 -->
+<div class="card" id="c2">
+<label>产品名（如：抽屉分隔收纳盒）</label>
+<input id="pname" type="text" placeholder="填产品名">
+<label>卖点（逗号隔开，如：可伸缩,免安装,加厚材质）</label>
+<input id="points" type="text" placeholder="卖点1,卖点2,卖点3">
+<div class="row">
+<div>
+<label>规格/尺寸</label>
+<input id="spec" type="text" placeholder="如：28x20x8cm">
+</div>
+<div>
+<label>适用场景</label>
+<input id="scene" type="text" placeholder="如：厨房/衣柜/办公桌">
+</div>
+</div>
+<button class="btn" onclick="genCopy()">生成标题和描述</button>
+<div class="out" id="out2"></div>
+<button class="btn copy" id="copy2" style="display:none" onclick="copyOut('out2')">复制文案</button>
+<p class="note">生成的是繁体模板（台湾站用繁体），上架前自己检查一遍：别写“第一/最强”这类夸大词，别用别人的品牌名和图片。</p>
+</div>
+
+<!-- 工具3：AI 修图提示词生成器 -->
+<div class="card" id="c3">
+<div class="row">
+<div>
+<label>品类</label>
+<select id="cat">
+<option>陶瓷杯</option><option>帆布包</option><option>运动鞋</option>
+<option>保温杯</option><option>台灯</option><option>蓝牙耳机</option>
+<option>连帽卫衣</option><option>手表</option><option>收纳盒</option>
+<option>其他产品</option>
+</select>
+</div>
+<div>
+<label>背景</label>
+<select id="bg">
+<option>纯白背景</option><option>浅色大理石台面</option><option>原木桌面</option>
+<option>温馨家居场景</option><option>户外自然光</option><option>浅灰渐变背景</option>
+</select>
+</div>
+</div>
+<div class="row">
+<div>
+<label>风格</label>
+<select id="style">
+<option>电商主图，干净利落</option><option>生活方式，真实自然</option>
+<option>高级感，杂志大片</option><option>清新明亮，年轻化</option>
+</select>
+</div>
+<div>
+<label>光线</label>
+<select id="light">
+<option>柔和自然光</option><option>明亮均匀棚拍光</option><option>侧光，有质感阴影</option>
+</select>
+</div>
+</div>
+<button class="btn" onclick="genPrompt()">生成提示词</button>
+<div class="out" id="out3"></div>
+<button class="btn copy" id="copy3" style="display:none" onclick="copyOut('out3')">复制提示词</button>
+<p class="note">复制后粘到即梦或豆包，配上你的产品原图一起用。练习图只练手，不能当真商品图上架。</p>
+</div>
+
+<div class="toast" id="toast">已复制</div>
+
+<script>
+document.querySelectorAll('.tab').forEach(function(b){
+b.onclick = function(){
+document.querySelectorAll('.tab').forEach(function(x){x.classList.remove('active')});
+document.querySelectorAll('.card').forEach(function(x){x.classList.remove('active')});
+b.classList.add('active');
+document.getElementById(b.dataset.t).classList.add('active');
+};
+});
+function show(id, html){ var o=document.getElementById(id); o.innerHTML=html; o.classList.add('show');}
+function toast(){ var t=document.getElementById('toast'); t.classList.add('show'); setTimeout(function(){t.classList.remove('show')},1500);}
+function copyOut(id){
+var txt=document.getElementById(id).innerText;
+if(navigator.clipboard){ navigator.clipboard.writeText(txt).then(toast);}
+else { var ta=document.createElement('textarea'); ta.value=txt; document.body.appendChild(ta); ta.select(); document.execCommand('copy'); ta.remove(); toast();}
+}
+function calc(){
+var cost=parseFloat(document.getElementById('cost').value);
+var margin=parseFloat(document.getElementById('margin').value)/100;
+var fee=parseFloat(document.getElementById('fee').value)/100;
+var fx=parseFloat(document.getElementById('fx').value);
+var pay=document.getElementById('payfee').checked?0.025:0;
+if(!(cost>0)||!(margin>=0)||!(fx>0)){ show('out1','成本、毛利率、汇率填数字再算。'); return;}
+var ship=0.065;
+var rateDay=fee+ship+pay, ratePromo=rateDay+0.04;
+var pDay=cost/(1-margin-rateDay), pPromo=cost/(1-margin-ratePromo);
+if(!(pDay>0)||!(pPromo>0)){ show('out1','毛利率加费率超过 100% 了，调低毛利率再算。'); return;}
+show('out1',
+'平日售价 <span class="big">'+pDay.toFixed(1)+' 元</span>（约 NT$'+Math.round(pDay*fx)+'）\n'+
+'大促售价 <span class="big">'+pPromo.toFixed(1)+' 元</span>（约 NT$'+Math.round(pPromo*fx)+'）\n'+
+'平日总费率 '+(rateDay*100).toFixed(1)+'%（成交 '+(fee*100)+'% + 免运 6.5%'+(pay?' + 金流约 2.5%':'')+'）\n'+
+'大促总费率 '+(ratePromo*100).toFixed(1)+'%（再加 4%）');
+}
+function genCopy(){
+var name=document.getElementById('pname').value.trim()||'收纳好物';
+var pts=document.getElementById('points').value.split(/[,，、]/).map(function(s){return s.trim()}).filter(Boolean);
+var spec=document.getElementById('spec').value.trim();
+var scene=document.getElementById('scene').value.trim();
+var title=''+name+(pts.length?' '+pts.join(' '):'')+(scene?' '+scene+'適用':'')+' 台灣出貨';
+var lines=['標題：'+title,'','商品描述：','✦ '+name+'，日常收納整理的好幫手'];
+pts.forEach(function(p){ lines.push('✦ '+p);});
+if(spec) lines.push('規格：'+spec);
+if(scene) lines.push('適用：'+scene);
+lines.push('','下單前請確認尺寸與規格，有問題歡迎聊聊詢問。','台灣現貨，快速出貨。');
+show('out2', lines.join('\n'));
+document.getElementById('copy2').style.display='block';
+}
+function genPrompt(){
+var cat=document.getElementById('cat').value;
+var bg=document.getElementById('bg').value;
+var style=document.getElementById('style').value;
+var light=document.getElementById('light').value;
+var p='把这张'+cat+'的产品图修成电商图：换成'+bg+'，'+light+'，'+style+'。保持产品本身的形状、颜色、材质和细节完全不变，不要变形，不要多出或少掉部件，画面里不要出现文字、水印和多余物品。产品居中，边缘干净，质感清晰，高清。';
+show('out3', p);
+document.getElementById('copy3').style.display='block';
+}
+</script>
+</body>
+</html>
