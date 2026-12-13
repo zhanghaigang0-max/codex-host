@@ -1,15 +1,15 @@
 {
-  "generated_at_utc": "2026-12-12T14:49:08.269489+00:00",
+  "generated_at_utc": "2026-12-13T13:29:10.811202+00:00",
   "disclaimer": "仅供研究，不构成投资建议；无自动交易功能。",
   "assets": [],
   "errors": [
     {
       "symbol": "NVDA",
-      "error": "'Date'"
+      "error": "<urlopen error timed out>"
     },
     {
       "symbol": "QQQ",
-      "error": "'Date'"
+      "error": "<urlopen error timed out>"
     },
     {
       "symbol": "BTCUSDT",
