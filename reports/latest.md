@@ -1,6 +1,6 @@
 # AI 金融决策中心｜每日市场观察
 
-- 生成时间：2026-12-13 13:29 UTC（北京时间 2026-12-13 21:29）
+- 生成时间：2026-12-14 14:07 UTC（北京时间 2026-12-14 22:07）
 - 当前版本：行情采集 + 规则指标分析（尚未接入生成式 AI，不把规则信号称为 AI 判断）
 - 覆盖资产：NVDA、QQQ、BTC、ETH
 
@@ -13,8 +13,8 @@
 
 ## 数据获取异常
 
-- NVDA：<urlopen error timed out>
-- QQQ：<urlopen error timed out>
+- NVDA：'Date'
+- QQQ：'Date'
 - BTCUSDT：HTTP Error 451: 
 - ETHUSDT：HTTP Error 451: 
 
