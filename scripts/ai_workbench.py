@@ -50,7 +50,7 @@ def market_snapshot():
 def model_call(name,key_env,model_env,default_model,endpoint,headers_fn,body_fn,extract_fn,prompt):
     key=os.getenv(key_env)
     if not key: return {"provider":name,"status":"not_configured","detail":"请在 GitHub Actions Secrets 配置对应 API Key。"}
-    model=os.getenv(model_env,default_model)
+    model=os.getenv(model_env) or default_model
     try:
         body=body_fn(model,prompt)
         req=urllib.request.Request(endpoint(model,key),data=json.dumps(body).encode(),headers={"User-Agent":UA,"Content-Type":"application/json",**headers_fn(key)})
