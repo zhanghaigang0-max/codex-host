@@ -24,6 +24,6 @@ jobs:
       - name: Compile Python
         working-directory: payment-starter
         run: python -m compileall -q server.py
-      - name: Check demo mode default
+      - name: Check real payment stays disabled
         working-directory: payment-starter
-        run: python -c "import server; assert server.MODE == 'mock'; assert server.health()['live_payments_enabled'] is False"
+        run: python -c "import server; assert server.health()['real_payment_enabled'] is False; assert server.health()['ok'] is True"
