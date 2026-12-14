@@ -1,0 +1,29 @@
+name: Payment starter CI
+on:
+  push:
+    paths:
+      - "payment-starter/**"
+      - ".github/workflows/payment-starter-ci.yml"
+  pull_request:
+    paths:
+      - "payment-starter/**"
+      - ".github/workflows/payment-starter-ci.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install dependencies
+        run: pip install -r payment-starter/requirements.txt
+      - name: Compile Python
+        working-directory: payment-starter
+        run: python -m compileall -q server.py
+      - name: Check demo mode default
+        working-directory: payment-starter
+        run: python -c "import server; assert server.MODE == 'mock'; assert server.health()['live_payments_enabled'] is False"
