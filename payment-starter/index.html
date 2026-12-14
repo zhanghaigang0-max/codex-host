@@ -1,45 +1,37 @@
 <!doctype html>
 <html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#101827"><title>商家收款台 · 演示版</title>
+<meta name="theme-color" content="#101827"><title>商家订单台</title>
 <style>
 :root{color-scheme:dark;--bg:#0b1220;--panel:#121d30;--line:#293950;--muted:#9aabc2;--text:#edf3fb;--accent:#79d2ff}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:15px/1.6 system-ui,-apple-system,"PingFang SC",sans-serif}
-main{max-width:760px;margin:auto;padding:22px 16px 50px}h1{font-size:26px;margin:8px 0}p{color:var(--muted)}
+main{max-width:760px;margin:auto;padding:22px 16px 50px}h1{font-size:26px;margin:8px 0}
 .card{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:17px;margin:14px 0}
 label{display:block;margin:12px 0 5px;color:#c8d5e5}input,select{width:100%;padding:13px;border-radius:10px;border:1px solid var(--line);background:#0b1423;color:var(--text);font-size:16px}
-button{width:100%;padding:14px;border:0;border-radius:11px;background:#1677d2;color:white;font-size:16px;font-weight:700;margin-top:16px}
-.warn{border:1px solid #80652c;background:#2a2417;color:#ffe0a0;padding:12px;border-radius:10px}
-.pill{display:inline-block;border:1px solid #80652c;color:#ffe0a0;border-radius:99px;padding:3px 10px;font-size:12px}
-#result{display:none;text-align:center}#qr{background:white;padding:12px;display:inline-block;border-radius:12px;margin:12px auto}#qr canvas,#qr img{display:block}
-small{color:var(--muted)}a{color:var(--accent)}
+button{padding:13px;border:0;border-radius:10px;background:#1677d2;color:white;font-size:15px;font-weight:700;margin-top:12px;cursor:pointer}
+.primary{width:100%}.warn{border:1px solid #80652c;background:#2a2417;color:#ffe0a0;padding:12px;border-radius:10px}
+.muted{color:var(--muted)}.pill{display:inline-block;border:1px solid #80652c;color:#ffe0a0;border-radius:99px;padding:3px 10px;font-size:12px}
+#result{display:none}#qr{background:white;padding:12px;display:inline-block;border-radius:12px;margin:12px auto}#qr canvas,#qr img{display:block}
+.order{border-bottom:1px solid var(--line);padding:12px 0;overflow-wrap:anywhere}.row{display:flex;gap:8px;flex-wrap:wrap}.row>*{flex:1}
 </style></head><body><main>
-<span class="pill">MVP · 模拟收款 · 不收真实资金</span>
-<h1>商家收款台</h1><p>创建订单，生成演示二维码，模拟异地客户扫码流程。</p>
-<div class="warn">注意：当前二维码不是微信支付码或支付宝收款码，不能收款。真实支付必须接入已审核的商户官方接口。</div>
-<section class="card"><h2>创建收款订单</h2>
+<span class="pill">订单管理 MVP · 尚未开通真实收款</span>
+<h1>商家订单台</h1><p class="muted">先把订单、客户分享、付款凭证登记和人工核对流程做好。</p>
+<div class="warn">当前没有商户支付资质或官方支付账号：本系统不会生成微信/支付宝真实支付二维码，也不会接收资金。二维码是订单链接，不是付款码。</div>
+<section class="card"><h2>创建订单</h2>
 <label for="desc">商品 / 服务说明</label><input id="desc" maxlength="120" value="商品订单">
-<label for="amount">金额（人民币）</label><input id="amount" type="number" min="0.01" max="50000" step="0.01" placeholder="例如 99.00">
-<label for="channel">客户支付方式</label><select id="channel"><option value="wechat">微信支付（演示）</option><option value="alipay">支付宝（演示）</option></select>
-<button id="create">生成演示订单二维码</button></section>
-<section class="card" id="result"><h2>订单已创建</h2><div id="qr"></div><p id="order"></p><p id="amountText"></p><span class="pill">仅供流程演示，不代表付款成功</span><p id="status">状态：等待模拟支付</p><button id="simulate">模拟客户已付款（仅演示）</button></section>
-<section class="card"><h3>正式上线还需要</h3><p>商户主体与结算账户、微信支付/支付宝商户审核、服务端密钥、支付回调验签、数据库、HTTPS 域名和退款/对账流程。</p><small>请勿把商户私钥、API 密钥放进网页、公开仓库或聊天窗口。</small></section>
+<label for="amount">订单金额（人民币）</label><input id="amount" type="number" min="0.01" max="50000" step="0.01" placeholder="例如 99.00">
+<label for="channel">客户希望使用的方式</label><select id="channel"><option value="wechat">微信支付（意向）</option><option value="alipay">支付宝（意向）</option></select>
+<button class="primary" id="create">创建订单并生成分享二维码</button></section>
+<section class="card" id="result"><h2>订单已创建</h2><div id="qr"></div><p id="order"></p><p id="amountText"></p><p class="muted">客户扫码只能查看订单，不能在这里付款。你可复制链接发给异地客户。</p><button id="copy">复制订单链接</button><p id="share" class="muted"></p></section>
+<section class="card"><h2>登记付款信息</h2><label for="orderId">订单号</label><input id="orderId" placeholder="ORD..."><label for="ref">客户提供的交易单号（选填）</label><input id="ref" maxlength="100"><label for="note">备注（选填）</label><input id="note" maxlength="300"><button class="primary" id="evidence">提交付款信息</button><p class="muted">提交信息不等于到账。商家必须在本人银行/支付账户实际核实入账后，才能人工确认。</p></section>
+<section class="card"><h2>商家订单核对</h2><label for="admin">管理员密钥（只保存在本次页面内存）</label><input id="admin" type="password" autocomplete="off" placeholder="部署时自行设置 ADMIN_TOKEN"><button class="primary" id="load">读取订单</button><div id="orders"></div></section>
+<section class="card"><h3>接下来申请官方收款资格</h3><p>微信支付可了解“小微商户”渠道，但通常需通过合规服务商申请，并提供身份证、结算银行卡及经营辅助证明；当前公开规则对线上经营场景有限制。支付宝需按个人/商家主体和具体产品的准入要求申请。</p><p class="muted">不要提交身份证、银行卡或支付密钥到这个演示网站或公开 GitHub 仓库。</p></section>
 </main>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
 <script>
-const $=id=>document.getElementById(id);let current=null;
-$("create").onclick=async()=>{
- const amount=Number($("amount").value);
- if(!Number.isFinite(amount)||amount<=0){alert("请输入有效金额");return}
- $("create").disabled=true;
- try{
-  const r=await fetch("/api/orders",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({description:$("desc").value||"商品订单",amount_cny:amount.toFixed(2),channel:$("channel").value})});
-  const data=await r.json();if(!r.ok)throw new Error(data.detail||"创建失败");current=data;
-  $("result").style.display="block";$("qr").innerHTML="";
-  new QRCode($("qr"),{text:data.demo_payload,width:210,height:210});
-  $("order").textContent="订单号："+data.order_id;
-  $("amountText").textContent="金额：¥"+data.amount_cny+" · "+(data.channel==="wechat"?"微信":"支付宝")+"演示";
-  $("status").textContent="状态：PENDING_DEMO（未付款）";
- }catch(e){alert(e.message)}finally{$("create").disabled=false}
-};
-$("simulate").onclick=()=>{if(!current)return;$("status").textContent="状态：PAID_DEMO（模拟成功，不代表真实到账）";};
+const $=id=>document.getElementById(id);let lastUrl="";
+$("create").onclick=async()=>{const amount=Number($("amount").value);if(!Number.isFinite(amount)||amount<=0){alert("请输入有效金额");return}
+try{const r=await fetch("/api/orders",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({description:$("desc").value||"商品订单",amount_cny:amount.toFixed(2),channel:$("channel").value})});const d=await r.json();if(!r.ok)throw Error(d.detail||"创建失败");lastUrl=location.origin+"/order/"+d.id;$("result").style.display="block";$("qr").innerHTML="";new QRCode($("qr"),{text:lastUrl,width:210,height:210});$("order").textContent="订单号："+d.id;$("amountText").textContent="金额：¥"+d.amount_cny;$("share").textContent=lastUrl;$("orderId").value=d.id;}catch(e){alert(e.message)}};
+$("copy").onclick=async()=>{if(!lastUrl)return;try{await navigator.clipboard.writeText(lastUrl);alert("订单链接已复制")}catch{alert(lastUrl)}};
+$("evidence").onclick=async()=>{const id=$("orderId").value.trim();if(!id)return alert("请填写订单号");const r=await fetch("/api/orders/"+encodeURIComponent(id)+"/evidence",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({payment_reference:$("ref").value,customer_note:$("note").value})});const d=await r.json();alert(r.ok?"已登记信息，尚未确认到账":(d.detail||"提交失败"));};
+$("load").onclick=async()=>{const token=$("admin").value;if(!token)return alert("请填写管理员密钥");const r=await fetch("/api/admin/orders",{headers:{Authorization:"Bearer "+token}});const data=await r.json();if(!r.ok)return alert(data.detail||"读取失败");$("orders").innerHTML="";for(const o of data){const el=document.createElement("div");el.className="order";const title=document.createElement("b");title.textContent=o.id+" · ¥"+o.amount_cny+" · "+o.status;const p=document.createElement("p");p.textContent=o.description+"；交易单号："+(o.payment_reference||"未提供");el.append(title,p);if(o.status==="UNPAID"){const b=document.createElement("button");b.textContent="核实实际到账后人工确认";b.onclick=async()=>{if(!confirm("请先在支付账户/银行流水核实金额和交易单号确已到账。确认后再继续。"))return;const v=await fetch("/api/admin/orders/"+encodeURIComponent(o.id),{method:"POST",headers:{"Content-Type":"application/json",Authorization:"Bearer "+token},body:JSON.stringify({action:"confirm_paid"})});const z=await v.json();alert(v.ok?"已人工确认":(z.detail||"操作失败"));if(v.ok)$("load").click()};el.append(b)}$("orders").append(el)}};
 </script></body></html>
