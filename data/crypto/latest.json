@@ -1,0 +1,45 @@
+{
+  "system": "加密资产研究系统",
+  "generated_at_utc": "2026-12-14T07:36:53.200131+00:00",
+  "assets": [
+    {
+      "asset": "BITCOIN",
+      "price_usd": 47391.34867609306,
+      "change_1d_pct": -0.39,
+      "change_7d_pct": -0.056,
+      "sma7": 47736.3419,
+      "sma30": 55614.8505,
+      "as_of_ms": 1797233700000,
+      "source": "CoinGecko"
+    },
+    {
+      "asset": "ETHEREUM",
+      "price_usd": 1482.9637624573081,
+      "change_1d_pct": 0.944,
+      "change_7d_pct": 2.736,
+      "sma7": 1463.7691,
+      "sma30": 1606.8893,
+      "as_of_ms": 1797233700000,
+      "source": "CoinGecko"
+    }
+  ],
+  "errors": [],
+  "ai_models": [
+    {
+      "provider": "OpenAI",
+      "status": "not_configured",
+      "detail": "请在 GitHub Actions Secrets 配置对应 API Key。"
+    },
+    {
+      "provider": "Google Gemini",
+      "status": "not_configured",
+      "detail": "请在 GitHub Actions Secrets 配置对应 API Key。"
+    },
+    {
+      "provider": "Anthropic Claude",
+      "status": "not_configured",
+      "detail": "请在 GitHub Actions Secrets 配置对应 API Key。"
+    }
+  ],
+  "disclaimer": "仅供研究，不构成投资建议；不连接券商或交易所，不执行真实交易。"
+}
