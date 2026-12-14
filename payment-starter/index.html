@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#101827"><title>商家收款台 · 演示版</title>
+<style>
+:root{color-scheme:dark;--bg:#0b1220;--panel:#121d30;--line:#293950;--muted:#9aabc2;--text:#edf3fb;--accent:#79d2ff}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:15px/1.6 system-ui,-apple-system,"PingFang SC",sans-serif}
+main{max-width:760px;margin:auto;padding:22px 16px 50px}h1{font-size:26px;margin:8px 0}p{color:var(--muted)}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:17px;margin:14px 0}
+label{display:block;margin:12px 0 5px;color:#c8d5e5}input,select{width:100%;padding:13px;border-radius:10px;border:1px solid var(--line);background:#0b1423;color:var(--text);font-size:16px}
+button{width:100%;padding:14px;border:0;border-radius:11px;background:#1677d2;color:white;font-size:16px;font-weight:700;margin-top:16px}
+.warn{border:1px solid #80652c;background:#2a2417;color:#ffe0a0;padding:12px;border-radius:10px}
+.pill{display:inline-block;border:1px solid #80652c;color:#ffe0a0;border-radius:99px;padding:3px 10px;font-size:12px}
+#result{display:none;text-align:center}#qr{background:white;padding:12px;display:inline-block;border-radius:12px;margin:12px auto}#qr canvas,#qr img{display:block}
+small{color:var(--muted)}a{color:var(--accent)}
+</style></head><body><main>
+<span class="pill">MVP · 模拟收款 · 不收真实资金</span>
+<h1>商家收款台</h1><p>创建订单，生成演示二维码，模拟异地客户扫码流程。</p>
+<div class="warn">注意：当前二维码不是微信支付码或支付宝收款码，不能收款。真实支付必须接入已审核的商户官方接口。</div>
+<section class="card"><h2>创建收款订单</h2>
+<label for="desc">商品 / 服务说明</label><input id="desc" maxlength="120" value="商品订单">
+<label for="amount">金额（人民币）</label><input id="amount" type="number" min="0.01" max="50000" step="0.01" placeholder="例如 99.00">
+<label for="channel">客户支付方式</label><select id="channel"><option value="wechat">微信支付（演示）</option><option value="alipay">支付宝（演示）</option></select>
+<button id="create">生成演示订单二维码</button></section>
+<section class="card" id="result"><h2>订单已创建</h2><div id="qr"></div><p id="order"></p><p id="amountText"></p><span class="pill">仅供流程演示，不代表付款成功</span><p id="status">状态：等待模拟支付</p><button id="simulate">模拟客户已付款（仅演示）</button></section>
+<section class="card"><h3>正式上线还需要</h3><p>商户主体与结算账户、微信支付/支付宝商户审核、服务端密钥、支付回调验签、数据库、HTTPS 域名和退款/对账流程。</p><small>请勿把商户私钥、API 密钥放进网页、公开仓库或聊天窗口。</small></section>
+</main>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+<script>
+const $=id=>document.getElementById(id);let current=null;
+$("create").onclick=async()=>{
+ const amount=Number($("amount").value);
+ if(!Number.isFinite(amount)||amount<=0){alert("请输入有效金额");return}
+ $("create").disabled=true;
+ try{
+  const r=await fetch("/api/orders",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({description:$("desc").value||"商品订单",amount_cny:amount.toFixed(2),channel:$("channel").value})});
+  const data=await r.json();if(!r.ok)throw new Error(data.detail||"创建失败");current=data;
+  $("result").style.display="block";$("qr").innerHTML="";
+  new QRCode($("qr"),{text:data.demo_payload,width:210,height:210});
+  $("order").textContent="订单号："+data.order_id;
+  $("amountText").textContent="金额：¥"+data.amount_cny+" · "+(data.channel==="wechat"?"微信":"支付宝")+"演示";
+  $("status").textContent="状态：PENDING_DEMO（未付款）";
+ }catch(e){alert(e.message)}finally{$("create").disabled=false}
+};
+$("simulate").onclick=()=>{if(!current)return;$("status").textContent="状态：PAID_DEMO（模拟成功，不代表真实到账）";};
+</script></body></html>
