@@ -1,6 +1,11 @@
 name: AI 工作台 - 商品趋势与市场多模型分析
 
 on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/ai_workbench.py"
+      - ".github/workflows/ai-workbench.yml"
   schedule:
     - cron: "15 1 * * *"
   workflow_dispatch:
@@ -23,12 +28,12 @@ jobs:
           python-version: "3.12"
       - name: 采集公开数据并调用已配置模型
         env:
-          OPENAI_API_KEY: \${{ secrets.OPENAI_API_KEY }}
-          OPENAI_MODEL: \${{ vars.OPENAI_MODEL }}
-          GEMINI_API_KEY: \${{ secrets.GEMINI_API_KEY }}
-          GEMINI_MODEL: \${{ vars.GEMINI_MODEL }}
-          ANTHROPIC_API_KEY: \${{ secrets.ANTHROPIC_API_KEY }}
-          ANTHROPIC_MODEL: \${{ vars.ANTHROPIC_MODEL }}
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          OPENAI_MODEL: ${{ vars.OPENAI_MODEL }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          ANTHROPIC_MODEL: ${{ vars.ANTHROPIC_MODEL }}
         run: python scripts/ai_workbench.py
       - name: 提交最新报告
         run: |
