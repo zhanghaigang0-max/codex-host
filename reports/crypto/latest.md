@@ -1,14 +1,14 @@
 # 加密货币 AI 自动分析报告
 
-- 生成时间 UTC：2026-12-16T03:26:17.934933+00:00
+- 生成时间 UTC：2026-12-16T15:01:46.903672+00:00
 - 分析范围：BTC、ETH
 - 数据源：CoinGecko 公共 API
 - 行情可能延迟或不可用；仅供研究，不构成投资建议，不执行交易。
 
 ## 数据快照
 
-- {"asset": "BITCOIN", "price_usd": 44700.158000816766, "change_1d_pct": 1.012, "change_7d_pct": -11.353, "sma7": 46242.9026, "sma30": 54185.6907, "as_of_ms": 1797391490000, "source": "CoinGecko"}
-- {"asset": "ETHEREUM", "price_usd": 1397.5216381294485, "change_1d_pct": 1.319, "change_7d_pct": -7.449, "sma7": 1426.473, "sma30": 1574.3404, "as_of_ms": 1797391480000, "source": "CoinGecko"}
+- {"asset": "BITCOIN", "price_usd": 43379.35959780871, "change_1d_pct": -1.973, "change_7d_pct": -13.973, "sma7": 46054.2172, "sma30": 54141.6641, "as_of_ms": 1797433210000, "source": "CoinGecko"}
+- {"asset": "ETHEREUM", "price_usd": 1337.5318258074592, "change_1d_pct": -3.03, "change_7d_pct": -11.422, "sma7": 1417.9031, "sma30": 1572.3407, "as_of_ms": 1797433190000, "source": "CoinGecko"}
 
 ## 多模型独立分析
 
