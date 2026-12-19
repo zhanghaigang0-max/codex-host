@@ -1,25 +1,25 @@
 {
   "system": "加密资产研究系统",
-  "generated_at_utc": "2026-12-18T23:19:32.654563+00:00",
+  "generated_at_utc": "2026-12-19T03:43:44.339334+00:00",
   "assets": [
     {
       "asset": "BITCOIN",
-      "price_usd": 45650.87592777582,
-      "change_1d_pct": 1.959,
-      "change_7d_pct": -2.761,
-      "sma7": 45653.7175,
-      "sma30": 52913.5669,
-      "as_of_ms": 1797635880000,
+      "price_usd": 46865.78661863771,
+      "change_1d_pct": 2.516,
+      "change_7d_pct": -1.571,
+      "sma7": 45556.063,
+      "sma30": 52413.8639,
+      "as_of_ms": 1797651710000,
       "source": "CoinGecko"
     },
     {
       "asset": "ETHEREUM",
-      "price_usd": 1516.895688970462,
-      "change_1d_pct": 5.67,
-      "change_7d_pct": 4.68,
-      "sma7": 1428.8172,
-      "sma30": 1551.5432,
-      "as_of_ms": 1797635850000,
+      "price_usd": 1561.6627664959412,
+      "change_1d_pct": 3.093,
+      "change_7d_pct": 7.108,
+      "sma7": 1443.3253,
+      "sma30": 1545.0095,
+      "as_of_ms": 1797651710000,
       "source": "CoinGecko"
     }
   ],
