@@ -1,51 +1,51 @@
 # AI 工作台｜每日情报
 
-- 生成时间：2026-12-19T06:10:59.185239+00:00
+- 生成时间：2026-12-20T06:16:28.157058+00:00
 
 > 搜索热度不是销量；行情可能延迟。仅供研究，不构成投资建议。本系统不会自动交易、采购或发布商品。
 
 ## 全球商品趋势线索
 
+- **US**：danny ramirez（Google Trends RSS）
+- **US**：anya taylor joy（Google Trends RSS）
+- **US**：snow storm weather forecast（Google Trends RSS）
 - **US**：smiths（Google Trends RSS）
-- **US**：hayley atwell（Google Trends RSS）
-- **US**：snoqualmie pass weather（Google Trends RSS）
-- **US**：ms marvel（Google Trends RSS）
-- **US**：doomsday budget（Google Trends RSS）
-- **US**：the marvels（Google Trends RSS）
-- **US**：ezra frech（Google Trends RSS）
-- **US**：quinn finley（Google Trends RSS）
-- **US**：emma stone（Google Trends RSS）
-- **US**：southern university basketball（Google Trends RSS）
-- **GB**：nz vs aus（Google Trends RSS）
-- **GB**：man city appeal（Google Trends RSS）
-- **GB**：college football（Google Trends RSS）
-- **GB**：heat vs clippers（Google Trends RSS）
-- **GB**：monkey（Google Trends RSS）
-- **GB**：mls（Google Trends RSS）
-- **GB**：state pension（Google Trends RSS）
-- **GB**：timberwolves vs lakers（Google Trends RSS）
-- **GB**：fantastic four（Google Trends RSS）
-- **GB**：spurs vs bulls（Google Trends RSS）
-- **BR**：toronto raptors x golden state warriors（Google Trends RSS）
-- **BR**：latvéria（Google Trends RSS）
+- **US**：new zealand vs australia（Google Trends RSS）
+- **US**：ted（Google Trends RSS）
+- **US**：sharks game（Google Trends RSS）
+- **US**：logan cooley（Google Trends RSS）
+- **US**：joseph quinn（Google Trends RSS）
+- **US**：miami running backs（Google Trends RSS）
+- **GB**：new zealand national cricket team vs australia national cricket team（Google Trends RSS）
+- **GB**：steve mcclaren（Google Trends RSS）
+- **GB**：cooper flagg（Google Trends RSS）
+- **GB**：stock market today（Google Trends RSS）
+- **GB**：free spins no deposit（Google Trends RSS）
+- **GB**：government migrant crime data（Google Trends RSS）
+- **GB**：james marsden（Google Trends RSS）
+- **GB**：nuggets vs lakers（Google Trends RSS）
+- **GB**：storm diane waves（Google Trends RSS）
+- **GB**：car（Google Trends RSS）
+- **BR**：walker kessler（Google Trends RSS）
+- **BR**：ilia topuria（Google Trends RSS）
+- **BR**：jamal murray（Google Trends RSS）
+- **BR**：quentin grimes（Google Trends RSS）
+- **BR**：buffalo bills x chicago bears（Google Trends RSS）
+- **BR**：jungle fight（Google Trends RSS）
+- **BR**：scarlett johansson（Google Trends RSS）
+- **BR**：nikola jokic（Google Trends RSS）
+- **BR**：milton perácio（Google Trends RSS）
 - **BR**：thunderbolts（Google Trends RSS）
-- **BR**：recuperação judicial vasco（Google Trends RSS）
-- **BR**：beyonders（Google Trends RSS）
-- **BR**：clima em porto alegre（Google Trends RSS）
-- **BR**：tony stark（Google Trends RSS）
-- **BR**：lyoto machida（Google Trends RSS）
-- **BR**：austin reaves（Google Trends RSS）
-- **BR**：bulls（Google Trends RSS）
+- **SG**：endrick（Google Trends RSS）
+- **SG**：micron（Google Trends RSS）
+- **SG**：ming tsai（Google Trends RSS）
+- **SG**：fake cyclist protest image singapore（Google Trends RSS）
+- **SG**：小贩中心（Google Trends RSS）
+- **SG**：mavericks vs bulls（Google Trends RSS）
+- **SG**：nuggets vs lakers（Google Trends RSS）
+- **SG**：kobbie mainoo（Google Trends RSS）
 - **SG**：alice huang（Google Trends RSS）
-- **SG**：weather singapore（Google Trends RSS）
-- **SG**：united states forces japan（Google Trends RSS）
-- **SG**：long queues woodlands border crossing（Google Trends RSS）
-- **SG**：spurs vs bulls（Google Trends RSS）
-- **SG**：adrian sutil（Google Trends RSS）
-- **SG**：警察（Google Trends RSS）
-- **SG**：neel nanda（Google Trends RSS）
-- **SG**：scott bessent（Google Trends RSS）
-- **SG**：westgate（Google Trends RSS）
+- **SG**：rodrigo duterte（Google Trends RSS）
 
 搜索热度不是商品销量、购买意向或利润证明，必须人工验证。
 
