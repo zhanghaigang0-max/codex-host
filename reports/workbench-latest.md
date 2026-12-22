@@ -1,58 +1,58 @@
 # AI 工作台｜每日情报
 
-- 生成时间：2026-12-21T07:15:13.855801+00:00
+- 生成时间：2026-12-22T07:31:34.838806+00:00
 
 > 搜索热度不是销量；行情可能延迟。仅供研究，不构成投资建议。本系统不会自动交易、采购或发布商品。
 
 ## 全球商品趋势线索
 
-- **US**：remodeling（Google Trends RSS）
-- **US**：mcu movies in order（Google Trends RSS）
-- **US**：fresno weather（Google Trends RSS）
-- **US**：daredevil（Google Trends RSS）
-- **US**：prisoners（Google Trends RSS）
-- **US**：openai agents（Google Trends RSS）
-- **US**：sf weather（Google Trends RSS）
-- **US**：marvel（Google Trends RSS）
-- **US**：doomsday explained（Google Trends RSS）
-- **US**：paul atreides（Google Trends RSS）
-- **GB**：meteor showers（Google Trends RSS）
-- **GB**：myles lewis-skelly left out arsenal（Google Trends RSS）
-- **GB**：openai（Google Trends RSS）
-- **GB**：steps on royal variety performance（Google Trends RSS）
-- **GB**：weather（Google Trends RSS）
-- **GB**：harlan coben（Google Trends RSS）
-- **GB**：sun news（Google Trends RSS）
-- **GB**：alzheimers jab（Google Trends RSS）
-- **GB**：morrisons（Google Trends RSS）
-- **GB**：cyberattack（Google Trends RSS）
-- **BR**：casamento（Google Trends RSS）
-- **BR**：frankie valli（Google Trends RSS）
-- **BR**：indiana pacers（Google Trends RSS）
+- **US**：hayley atwell（Google Trends RSS）
+- **US**：salma hayek（Google Trends RSS）
+- **US**：sasha obama（Google Trends RSS）
+- **US**：emmy rossum（Google Trends RSS）
+- **US**：masayoshi yokoyama（Google Trends RSS）
+- **US**：elijah wood（Google Trends RSS）
+- **US**：cedric doumbe（Google Trends RSS）
+- **US**：brisbane bullets（Google Trends RSS）
+- **US**：gen x（Google Trends RSS）
+- **US**：weather los angeles（Google Trends RSS）
+- **GB**：omaze（Google Trends RSS）
+- **GB**：storm（Google Trends RSS）
+- **GB**：canada banks cyber attacks（Google Trends RSS）
+- **GB**：the rookie（Google Trends RSS）
+- **GB**：alzheimer's disease（Google Trends RSS）
+- **GB**：martinelli（Google Trends RSS）
+- **GB**：dailymail（Google Trends RSS）
+- **GB**：christmas eve cold supermoon（Google Trends RSS）
+- **GB**：britney spears（Google Trends RSS）
+- **GB**：nottingham forest f.c.（Google Trends RSS）
+- **BR**：bet（Google Trends RSS）
+- **BR**：weather tomorrow（Google Trends RSS）
+- **BR**：lakers（Google Trends RSS）
+- **BR**：foguete starship spacex（Google Trends RSS）
 - **BR**：panini（Google Trends RSS）
-- **BR**：florence pugh（Google Trends RSS）
-- **BR**：lance henriksen（Google Trends RSS）
-- **BR**：miami heat x sacramento kings（Google Trends RSS）
-- **BR**：sbt rio（Google Trends RSS）
-- **BR**：charles bassey（Google Trends RSS）
 - **BR**：vanessa kirby（Google Trends RSS）
-- **SG**：andy lau（Google Trends RSS）
-- **SG**：lance henriksen（Google Trends RSS）
-- **SG**：frankie valli（Google Trends RSS）
-- **SG**：shopping mall（Google Trends RSS）
-- **SG**：carlos tevez（Google Trends RSS）
-- **SG**：clippers vs pacers（Google Trends RSS）
-- **SG**：charmaine sheh（Google Trends RSS）
-- **SG**：new straits times（Google Trends RSS）
-- **SG**：celtics vs pistons（Google Trends RSS）
-- **SG**：openai（Google Trends RSS）
+- **BR**：hope（Google Trends RSS）
+- **BR**：vida útil（Google Trends RSS）
+- **BR**：alexandre portela（Google Trends RSS）
+- **BR**：lamelo ball（Google Trends RSS）
+- **SG**：andy lau daughter at concert（Google Trends RSS）
+- **SG**：khaled nordin swearing-in absence（Google Trends RSS）
+- **SG**：clippers vs nuggets（Google Trends RSS）
+- **SG**：corruption（Google Trends RSS）
+- **SG**：chavalit yongchaiyudh（Google Trends RSS）
+- **SG**：circles.life m1 network outage（Google Trends RSS）
+- **SG**：travel visa（Google Trends RSS）
+- **SG**：trabzonspor vs kocaelispor（Google Trends RSS）
+- **SG**：timberwolves vs suns（Google Trends RSS）
+- **SG**：heat vs bulls（Google Trends RSS）
 
 搜索热度不是商品销量、购买意向或利润证明，必须人工验证。
 
 ## 股票与加密货币快照
 
-- **NVDA**：日线值 141.22000122070312；前收 137.77000427246094；时间 2026-12-18T14:30:00+00:00。
-- **QQQ**：日线值 677.9000244140625；前收 667.3900146484375；时间 2026-12-18T14:30:00+00:00。
+- **NVDA**：日线值 141.44000244140625；前收 141.22000122070312；时间 2026-12-21T14:30:00+00:00。
+- **QQQ**：日线值 677.989990234375；前收 677.9000244140625；时间 2026-12-21T14:30:00+00:00。
 
 数据异常：
 - BTCUSDT：HTTP Error 451: 
