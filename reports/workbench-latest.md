@@ -1,51 +1,51 @@
 # AI 工作台｜每日情报
 
-- 生成时间：2026-12-22T07:31:34.838806+00:00
+- 生成时间：2026-12-23T07:13:15.620265+00:00
 
 > 搜索热度不是销量；行情可能延迟。仅供研究，不构成投资建议。本系统不会自动交易、采购或发布商品。
 
 ## 全球商品趋势线索
 
-- **US**：hayley atwell（Google Trends RSS）
-- **US**：salma hayek（Google Trends RSS）
-- **US**：sasha obama（Google Trends RSS）
-- **US**：emmy rossum（Google Trends RSS）
-- **US**：masayoshi yokoyama（Google Trends RSS）
-- **US**：elijah wood（Google Trends RSS）
-- **US**：cedric doumbe（Google Trends RSS）
-- **US**：brisbane bullets（Google Trends RSS）
-- **US**：gen x（Google Trends RSS）
-- **US**：weather los angeles（Google Trends RSS）
-- **GB**：omaze（Google Trends RSS）
-- **GB**：storm（Google Trends RSS）
-- **GB**：canada banks cyber attacks（Google Trends RSS）
-- **GB**：the rookie（Google Trends RSS）
-- **GB**：alzheimer's disease（Google Trends RSS）
-- **GB**：martinelli（Google Trends RSS）
-- **GB**：dailymail（Google Trends RSS）
-- **GB**：christmas eve cold supermoon（Google Trends RSS）
-- **GB**：britney spears（Google Trends RSS）
-- **GB**：nottingham forest f.c.（Google Trends RSS）
-- **BR**：bet（Google Trends RSS）
-- **BR**：weather tomorrow（Google Trends RSS）
-- **BR**：lakers（Google Trends RSS）
-- **BR**：foguete starship spacex（Google Trends RSS）
-- **BR**：panini（Google Trends RSS）
-- **BR**：vanessa kirby（Google Trends RSS）
-- **BR**：hope（Google Trends RSS）
-- **BR**：vida útil（Google Trends RSS）
-- **BR**：alexandre portela（Google Trends RSS）
-- **BR**：lamelo ball（Google Trends RSS）
-- **SG**：andy lau daughter at concert（Google Trends RSS）
-- **SG**：khaled nordin swearing-in absence（Google Trends RSS）
-- **SG**：clippers vs nuggets（Google Trends RSS）
-- **SG**：corruption（Google Trends RSS）
-- **SG**：chavalit yongchaiyudh（Google Trends RSS）
-- **SG**：circles.life m1 network outage（Google Trends RSS）
-- **SG**：travel visa（Google Trends RSS）
-- **SG**：trabzonspor vs kocaelispor（Google Trends RSS）
-- **SG**：timberwolves vs suns（Google Trends RSS）
-- **SG**：heat vs bulls（Google Trends RSS）
+- **US**：paul atreides（Google Trends RSS）
+- **US**：pregnancy（Google Trends RSS）
+- **US**：natal（Google Trends RSS）
+- **US**：namor（Google Trends RSS）
+- **US**：weather springfield mo（Google Trends RSS）
+- **US**：apple security flaw（Google Trends RSS）
+- **US**：jack（Google Trends RSS）
+- **US**：silksong steelslayer（Google Trends RSS）
+- **US**：morez johnson jr.（Google Trends RSS）
+- **US**：ralph fiennes（Google Trends RSS）
+- **GB**：bbc news uk（Google Trends RSS）
+- **GB**：christmas eve eve（Google Trends RSS）
+- **GB**：john wayne（Google Trends RSS）
+- **GB**：morrisons（Google Trends RSS）
+- **GB**：sigourney weaver（Google Trends RSS）
+- **GB**：costa（Google Trends RSS）
+- **GB**：daily record（Google Trends RSS）
+- **GB**：darts results（Google Trends RSS）
+- **GB**：lily collins（Google Trends RSS）
+- **GB**：bruce willis（Google Trends RSS）
+- **BR**：79（Google Trends RSS）
+- **BR**：gui santos（Google Trends RSS）
+- **BR**：mercado da bola 2027（Google Trends RSS）
+- **BR**：cooper flagg（Google Trends RSS）
+- **BR**：patrick stewart（Google Trends RSS）
+- **BR**：litoral（Google Trends RSS）
+- **BR**：bam margera（Google Trends RSS）
+- **BR**：aday mara（Google Trends RSS）
+- **BR**：isaiah joe（Google Trends RSS）
+- **BR**：navidad（Google Trends RSS）
+- **SG**：liu wai-hung（Google Trends RSS）
+- **SG**：singapore companies cyber defence advice（Google Trends RSS）
+- **SG**：yaqut cholil qoumas（Google Trends RSS）
+- **SG**：mohd shuhaily mohd zain（Google Trends RSS）
+- **SG**：judge（Google Trends RSS）
+- **SG**：cdc（Google Trends RSS）
+- **SG**：investor（Google Trends RSS）
+- **SG**：warriors vs mavericks（Google Trends RSS）
+- **SG**：shiba inu（Google Trends RSS）
+- **SG**：brighton & hove albion f.c.（Google Trends RSS）
 
 搜索热度不是商品销量、购买意向或利润证明，必须人工验证。
 
