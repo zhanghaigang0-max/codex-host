@@ -1,58 +1,58 @@
 # AI 工作台｜每日情报
 
-- 生成时间：2026-12-23T07:13:15.620265+00:00
+- 生成时间：2026-12-24T07:25:47.659618+00:00
 
 > 搜索热度不是销量；行情可能延迟。仅供研究，不构成投资建议。本系统不会自动交易、采购或发布商品。
 
 ## 全球商品趋势线索
 
-- **US**：paul atreides（Google Trends RSS）
-- **US**：pregnancy（Google Trends RSS）
-- **US**：natal（Google Trends RSS）
-- **US**：namor（Google Trends RSS）
-- **US**：weather springfield mo（Google Trends RSS）
-- **US**：apple security flaw（Google Trends RSS）
-- **US**：jack（Google Trends RSS）
-- **US**：silksong steelslayer（Google Trends RSS）
-- **US**：morez johnson jr.（Google Trends RSS）
-- **US**：ralph fiennes（Google Trends RSS）
-- **GB**：bbc news uk（Google Trends RSS）
-- **GB**：christmas eve eve（Google Trends RSS）
-- **GB**：john wayne（Google Trends RSS）
-- **GB**：morrisons（Google Trends RSS）
-- **GB**：sigourney weaver（Google Trends RSS）
-- **GB**：costa（Google Trends RSS）
-- **GB**：daily record（Google Trends RSS）
-- **GB**：darts results（Google Trends RSS）
-- **GB**：lily collins（Google Trends RSS）
-- **GB**：bruce willis（Google Trends RSS）
-- **BR**：79（Google Trends RSS）
-- **BR**：gui santos（Google Trends RSS）
-- **BR**：mercado da bola 2027（Google Trends RSS）
+- **US**：remodeling（Google Trends RSS）
+- **US**：isabel may（Google Trends RSS）
+- **US**：nicki minaj（Google Trends RSS）
+- **US**：white（Google Trends RSS）
+- **US**：elsa pataky（Google Trends RSS）
+- **US**：costco price reductions tariff refunds（Google Trends RSS）
+- **US**：texans vs eagles（Google Trends RSS）
+- **US**：tulane football（Google Trends RSS）
+- **US**：kiyan anthony（Google Trends RSS）
+- **US**：toyotarou（Google Trends RSS）
+- **GB**：united arab emirates（Google Trends RSS）
+- **GB**：liverpool fc news（Google Trends RSS）
+- **GB**：sunrise（Google Trends RSS）
+- **GB**：angela rippon（Google Trends RSS）
+- **GB**：zohran mamdani（Google Trends RSS）
+- **GB**：louise haigh（Google Trends RSS）
+- **GB**：kieran maguire man city ffp（Google Trends RSS）
+- **GB**：joan collins（Google Trends RSS）
+- **GB**：tim burton（Google Trends RSS）
+- **GB**：kings vs mavericks（Google Trends RSS）
+- **BR**：e（Google Trends RSS）
 - **BR**：cooper flagg（Google Trends RSS）
-- **BR**：patrick stewart（Google Trends RSS）
-- **BR**：litoral（Google Trends RSS）
-- **BR**：bam margera（Google Trends RSS）
-- **BR**：aday mara（Google Trends RSS）
-- **BR**：isaiah joe（Google Trends RSS）
-- **BR**：navidad（Google Trends RSS）
-- **SG**：liu wai-hung（Google Trends RSS）
-- **SG**：singapore companies cyber defence advice（Google Trends RSS）
-- **SG**：yaqut cholil qoumas（Google Trends RSS）
-- **SG**：mohd shuhaily mohd zain（Google Trends RSS）
-- **SG**：judge（Google Trends RSS）
+- **BR**：bet365（Google Trends RSS）
+- **BR**：tim sweeney（Google Trends RSS）
+- **BR**：jamal murray（Google Trends RSS）
+- **BR**：miami heat x chicago bulls（Google Trends RSS）
+- **BR**：previsão do tempo pelotas（Google Trends RSS）
+- **BR**：aaron gordon（Google Trends RSS）
+- **BR**：baba miller（Google Trends RSS）
+- **BR**：metacritic（Google Trends RSS）
+- **SG**：domestic worker（Google Trends RSS）
+- **SG**：megaspeed（Google Trends RSS）
+- **SG**：christmas（Google Trends RSS）
+- **SG**：singapore police stolen crypto recovery（Google Trends RSS）
+- **SG**：yang di-pertuan agong（Google Trends RSS）
+- **SG**：clippers vs warriors（Google Trends RSS）
 - **SG**：cdc（Google Trends RSS）
-- **SG**：investor（Google Trends RSS）
-- **SG**：warriors vs mavericks（Google Trends RSS）
-- **SG**：shiba inu（Google Trends RSS）
-- **SG**：brighton & hove albion f.c.（Google Trends RSS）
+- **SG**：lakers vs nuggets（Google Trends RSS）
+- **SG**：minister（Google Trends RSS）
+- **SG**：commuting（Google Trends RSS）
 
 搜索热度不是商品销量、购买意向或利润证明，必须人工验证。
 
 ## 股票与加密货币快照
 
-- **NVDA**：日线值 141.44000244140625；前收 141.22000122070312；时间 2026-12-21T14:30:00+00:00。
-- **QQQ**：日线值 677.989990234375；前收 677.9000244140625；时间 2026-12-21T14:30:00+00:00。
+- **NVDA**：日线值 140.80999755859375；前收 134.92999267578125；时间 2026-12-23T14:30:00+00:00。
+- **QQQ**：日线值 677.260009765625；前收 669.1900024414062；时间 2026-12-23T14:30:00+00:00。
 
 数据异常：
 - BTCUSDT：HTTP Error 451: 
