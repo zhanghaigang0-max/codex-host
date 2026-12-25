@@ -1,58 +1,58 @@
 # AI 工作台｜每日情报
 
-- 生成时间：2026-12-24T07:25:47.659618+00:00
+- 生成时间：2026-12-25T07:39:06.773716+00:00
 
 > 搜索热度不是销量；行情可能延迟。仅供研究，不构成投资建议。本系统不会自动交易、采购或发布商品。
 
 ## 全球商品趋势线索
 
-- **US**：remodeling（Google Trends RSS）
-- **US**：isabel may（Google Trends RSS）
-- **US**：nicki minaj（Google Trends RSS）
-- **US**：white（Google Trends RSS）
-- **US**：elsa pataky（Google Trends RSS）
-- **US**：costco price reductions tariff refunds（Google Trends RSS）
-- **US**：texans vs eagles（Google Trends RSS）
-- **US**：tulane football（Google Trends RSS）
-- **US**：kiyan anthony（Google Trends RSS）
-- **US**：toyotarou（Google Trends RSS）
-- **GB**：united arab emirates（Google Trends RSS）
-- **GB**：liverpool fc news（Google Trends RSS）
+- **US**：san francisco weather（Google Trends RSS）
+- **US**：emma watson（Google Trends RSS）
+- **US**：nintendo（Google Trends RSS）
+- **US**：celine dion（Google Trends RSS）
+- **US**：jorge ortiz de pinedo（Google Trends RSS）
+- **US**：power outage nyc（Google Trends RSS）
+- **US**：fireworks（Google Trends RSS）
+- **US**：miami heat dancer collapse（Google Trends RSS）
+- **US**：gabriel iglesias（Google Trends RSS）
+- **US**：florence pugh（Google Trends RSS）
+- **GB**：celtic f.c.（Google Trends RSS）
+- **GB**：pazuzu（Google Trends RSS）
+- **GB**：philadelphia eagles standings（Google Trends RSS）
+- **GB**：the mail（Google Trends RSS）
+- **GB**：nintendo（Google Trends RSS）
+- **GB**：telegraph（Google Trends RSS）
+- **GB**：sun（Google Trends RSS）
 - **GB**：sunrise（Google Trends RSS）
-- **GB**：angela rippon（Google Trends RSS）
-- **GB**：zohran mamdani（Google Trends RSS）
-- **GB**：louise haigh（Google Trends RSS）
-- **GB**：kieran maguire man city ffp（Google Trends RSS）
-- **GB**：joan collins（Google Trends RSS）
-- **GB**：tim burton（Google Trends RSS）
-- **GB**：kings vs mavericks（Google Trends RSS）
-- **BR**：e（Google Trends RSS）
-- **BR**：cooper flagg（Google Trends RSS）
-- **BR**：bet365（Google Trends RSS）
-- **BR**：tim sweeney（Google Trends RSS）
-- **BR**：jamal murray（Google Trends RSS）
-- **BR**：miami heat x chicago bulls（Google Trends RSS）
-- **BR**：previsão do tempo pelotas（Google Trends RSS）
-- **BR**：aaron gordon（Google Trends RSS）
-- **BR**：baba miller（Google Trends RSS）
-- **BR**：metacritic（Google Trends RSS）
+- **GB**：eastenders（Google Trends RSS）
+- **GB**：roblox（Google Trends RSS）
+- **BR**：iphone 16（Google Trends RSS）
+- **BR**：o（Google Trends RSS）
+- **BR**：190（Google Trends RSS）
+- **BR**：argentina（Google Trends RSS）
+- **BR**：frank ocean（Google Trends RSS）
+- **BR**：ano novo（Google Trends RSS）
+- **BR**：papa leão xiv missa do galo（Google Trends RSS）
+- **BR**：papa francisco（Google Trends RSS）
+- **BR**：fogos（Google Trends RSS）
+- **BR**：25 de dezembro（Google Trends RSS）
+- **SG**：malaysian ringgit（Google Trends RSS）
+- **SG**：johor（Google Trends RSS）
+- **SG**：cleaver（Google Trends RSS）
+- **SG**：johari abdul ghani（Google Trends RSS）
+- **SG**：handbag（Google Trends RSS）
 - **SG**：domestic worker（Google Trends RSS）
-- **SG**：megaspeed（Google Trends RSS）
-- **SG**：christmas（Google Trends RSS）
-- **SG**：singapore police stolen crypto recovery（Google Trends RSS）
-- **SG**：yang di-pertuan agong（Google Trends RSS）
-- **SG**：clippers vs warriors（Google Trends RSS）
-- **SG**：cdc（Google Trends RSS）
-- **SG**：lakers vs nuggets（Google Trends RSS）
-- **SG**：minister（Google Trends RSS）
-- **SG**：commuting（Google Trends RSS）
+- **SG**：donald trump（Google Trends RSS）
+- **SG**：fadillah yusof（Google Trends RSS）
+- **SG**：police（Google Trends RSS）
+- **SG**：jake paul（Google Trends RSS）
 
 搜索热度不是商品销量、购买意向或利润证明，必须人工验证。
 
 ## 股票与加密货币快照
 
-- **NVDA**：日线值 140.80999755859375；前收 134.92999267578125；时间 2026-12-23T14:30:00+00:00。
-- **QQQ**：日线值 677.260009765625；前收 669.1900024414062；时间 2026-12-23T14:30:00+00:00。
+- **NVDA**：日线值 141.8300018310547；前收 140.80999755859375；时间 2026-12-24T14:30:00+00:00。
+- **QQQ**：日线值 680.8400268554688；前收 677.260009765625；时间 2026-12-24T14:30:00+00:00。
 
 数据异常：
 - BTCUSDT：HTTP Error 451: 
