@@ -1,51 +1,51 @@
 # AI 工作台｜每日情报
 
-- 生成时间：2026-12-25T07:39:06.773716+00:00
+- 生成时间：2026-12-26T07:16:06.681331+00:00
 
 > 搜索热度不是销量；行情可能延迟。仅供研究，不构成投资建议。本系统不会自动交易、采购或发布商品。
 
 ## 全球商品趋势线索
 
-- **US**：san francisco weather（Google Trends RSS）
-- **US**：emma watson（Google Trends RSS）
-- **US**：nintendo（Google Trends RSS）
-- **US**：celine dion（Google Trends RSS）
-- **US**：jorge ortiz de pinedo（Google Trends RSS）
-- **US**：power outage nyc（Google Trends RSS）
-- **US**：fireworks（Google Trends RSS）
-- **US**：miami heat dancer collapse（Google Trends RSS）
-- **US**：gabriel iglesias（Google Trends RSS）
-- **US**：florence pugh（Google Trends RSS）
-- **GB**：celtic f.c.（Google Trends RSS）
-- **GB**：pazuzu（Google Trends RSS）
-- **GB**：philadelphia eagles standings（Google Trends RSS）
-- **GB**：the mail（Google Trends RSS）
-- **GB**：nintendo（Google Trends RSS）
-- **GB**：telegraph（Google Trends RSS）
-- **GB**：sun（Google Trends RSS）
-- **GB**：sunrise（Google Trends RSS）
-- **GB**：eastenders（Google Trends RSS）
-- **GB**：roblox（Google Trends RSS）
-- **BR**：iphone 16（Google Trends RSS）
-- **BR**：o（Google Trends RSS）
-- **BR**：190（Google Trends RSS）
-- **BR**：argentina（Google Trends RSS）
-- **BR**：frank ocean（Google Trends RSS）
-- **BR**：ano novo（Google Trends RSS）
-- **BR**：papa leão xiv missa do galo（Google Trends RSS）
-- **BR**：papa francisco（Google Trends RSS）
-- **BR**：fogos（Google Trends RSS）
-- **BR**：25 de dezembro（Google Trends RSS）
-- **SG**：malaysian ringgit（Google Trends RSS）
-- **SG**：johor（Google Trends RSS）
-- **SG**：cleaver（Google Trends RSS）
-- **SG**：johari abdul ghani（Google Trends RSS）
-- **SG**：handbag（Google Trends RSS）
-- **SG**：domestic worker（Google Trends RSS）
-- **SG**：donald trump（Google Trends RSS）
-- **SG**：fadillah yusof（Google Trends RSS）
-- **SG**：police（Google Trends RSS）
-- **SG**：jake paul（Google Trends RSS）
+- **US**：seth meyers（Google Trends RSS）
+- **US**：julian strawther（Google Trends RSS）
+- **US**：martin short（Google Trends RSS）
+- **US**：anya taylor-joy（Google Trends RSS）
+- **US**：warriors game today（Google Trends RSS）
+- **US**：anderson cooper（Google Trends RSS）
+- **US**：paddy pimblett（Google Trends RSS）
+- **US**：stephen amell（Google Trends RSS）
+- **US**：iren（Google Trends RSS）
+- **US**：masked singer（Google Trends RSS）
+- **GB**：australia christmas day weather（Google Trends RSS）
+- **GB**：daily mail uk（Google Trends RSS）
+- **GB**：weather（Google Trends RSS）
+- **GB**：clima（Google Trends RSS）
+- **GB**：snow.forecast（Google Trends RSS）
+- **GB**：天氣（Google Trends RSS）
+- **GB**：wales（Google Trends RSS）
+- **GB**：tfl（Google Trends RSS）
+- **GB**：trafford centre（Google Trends RSS）
+- **GB**：john lewis uk（Google Trends RSS）
+- **BR**：novela quem ama cuida（Google Trends RSS）
+- **BR**：stephen curry（Google Trends RSS）
+- **BR**：warriors（Google Trends RSS）
+- **BR**：jason statham（Google Trends RSS）
+- **BR**：prince（Google Trends RSS）
+- **BR**：kenrich williams（Google Trends RSS）
+- **BR**：isaiah hartenstein（Google Trends RSS）
+- **BR**：warriors x nuggets（Google Trends RSS）
+- **BR**：palmeiras dione（Google Trends RSS）
+- **BR**：timberwolves x oklahoma city thunder（Google Trends RSS）
+- **SG**：what is boxing day（Google Trends RSS）
+- **SG**：马来西亚（Google Trends RSS）
+- **SG**：cuba（Google Trends RSS）
+- **SG**：mount alvernia hospital（Google Trends RSS）
+- **SG**：umno（Google Trends RSS）
+- **SG**：rsaf maritime medevac december 25（Google Trends RSS）
+- **SG**：storm（Google Trends RSS）
+- **SG**：warriors vs nuggets（Google Trends RSS）
+- **SG**：adebayo ogunlesi（Google Trends RSS）
+- **SG**：coinbase（Google Trends RSS）
 
 搜索热度不是商品销量、购买意向或利润证明，必须人工验证。
 
