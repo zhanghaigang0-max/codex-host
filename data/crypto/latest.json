@@ -1,24 +1,29 @@
 {
   "system": "加密资产研究系统",
-  "generated_at_utc": "2026-12-26T19:54:48.182512+00:00",
+  "generated_at_utc": "2026-12-26T23:22:12.561057+00:00",
   "assets": [
     {
       "asset": "BITCOIN",
-      "price_usd": 49459.8465059595,
-      "change_1d_pct": -0.804,
-      "change_7d_pct": 5.138,
-      "sma7": 47851.7317,
-      "sma30": 49519.0966,
-      "as_of_ms": 1798314810000,
+      "price_usd": 49274.27745042006,
+      "change_1d_pct": -1.176,
+      "change_7d_pct": 4.743,
+      "sma7": 47825.2219,
+      "sma30": 49512.911,
+      "as_of_ms": 1798327240000,
+      "source": "CoinGecko"
+    },
+    {
+      "asset": "ETHEREUM",
+      "price_usd": 1574.7488995017106,
+      "change_1d_pct": -0.828,
+      "change_7d_pct": 0.736,
+      "sma7": 1545.7793,
+      "sma30": 1512.7545,
+      "as_of_ms": 1798327220000,
       "source": "CoinGecko"
     }
   ],
-  "errors": [
-    {
-      "asset": "ETHEREUM",
-      "error": "HTTP Error 429: Too Many Requests"
-    }
-  ],
+  "errors": [],
   "ai_models": [
     {
       "provider": "OpenAI",
