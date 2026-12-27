@@ -1,51 +1,51 @@
 # AI 工作台｜每日情报
 
-- 生成时间：2026-12-26T07:16:06.681331+00:00
+- 生成时间：2026-12-27T07:11:06.893403+00:00
 
 > 搜索热度不是销量；行情可能延迟。仅供研究，不构成投资建议。本系统不会自动交易、采购或发布商品。
 
 ## 全球商品趋势线索
 
-- **US**：seth meyers（Google Trends RSS）
-- **US**：julian strawther（Google Trends RSS）
-- **US**：martin short（Google Trends RSS）
-- **US**：anya taylor-joy（Google Trends RSS）
-- **US**：warriors game today（Google Trends RSS）
-- **US**：anderson cooper（Google Trends RSS）
-- **US**：paddy pimblett（Google Trends RSS）
-- **US**：stephen amell（Google Trends RSS）
-- **US**：iren（Google Trends RSS）
-- **US**：masked singer（Google Trends RSS）
-- **GB**：australia christmas day weather（Google Trends RSS）
-- **GB**：daily mail uk（Google Trends RSS）
-- **GB**：weather（Google Trends RSS）
-- **GB**：clima（Google Trends RSS）
-- **GB**：snow.forecast（Google Trends RSS）
-- **GB**：天氣（Google Trends RSS）
-- **GB**：wales（Google Trends RSS）
-- **GB**：tfl（Google Trends RSS）
-- **GB**：trafford centre（Google Trends RSS）
-- **GB**：john lewis uk（Google Trends RSS）
-- **BR**：novela quem ama cuida（Google Trends RSS）
-- **BR**：stephen curry（Google Trends RSS）
-- **BR**：warriors（Google Trends RSS）
-- **BR**：jason statham（Google Trends RSS）
-- **BR**：prince（Google Trends RSS）
-- **BR**：kenrich williams（Google Trends RSS）
-- **BR**：isaiah hartenstein（Google Trends RSS）
-- **BR**：warriors x nuggets（Google Trends RSS）
-- **BR**：palmeiras dione（Google Trends RSS）
-- **BR**：timberwolves x oklahoma city thunder（Google Trends RSS）
-- **SG**：what is boxing day（Google Trends RSS）
-- **SG**：马来西亚（Google Trends RSS）
-- **SG**：cuba（Google Trends RSS）
-- **SG**：mount alvernia hospital（Google Trends RSS）
-- **SG**：umno（Google Trends RSS）
-- **SG**：rsaf maritime medevac december 25（Google Trends RSS）
-- **SG**：storm（Google Trends RSS）
-- **SG**：warriors vs nuggets（Google Trends RSS）
-- **SG**：adebayo ogunlesi（Google Trends RSS）
-- **SG**：coinbase（Google Trends RSS）
+- **US**：snl tonight host（Google Trends RSS）
+- **US**：california lottery（Google Trends RSS）
+- **US**：seahawks no 6 seed chances（Google Trends RSS）
+- **US**：sicario（Google Trends RSS）
+- **US**：shah rukh khan（Google Trends RSS）
+- **US**：chadwick boseman（Google Trends RSS）
+- **US**：landman season 3（Google Trends RSS）
+- **US**：ben stiller（Google Trends RSS）
+- **US**：kendall jenner（Google Trends RSS）
+- **US**：will smith（Google Trends RSS）
+- **GB**：us storms（Google Trends RSS）
+- **GB**：sky news uk（Google Trends RSS）
+- **GB**：michael rae（Google Trends RSS）
+- **GB**：australia vs new zealand（Google Trends RSS）
+- **GB**：lotto results national lottery results（Google Trends RSS）
+- **GB**：man city punishment（Google Trends RSS）
+- **GB**：cuban military（Google Trends RSS）
+- **GB**：bbcnews（Google Trends RSS）
+- **GB**：deontay wilder（Google Trends RSS）
+- **GB**：h（Google Trends RSS）
+- **BR**：in（Google Trends RSS）
+- **BR**：temperatura são paulo（Google Trends RSS）
+- **BR**：paapa essiedu saiu de harry potter（Google Trends RSS）
+- **BR**：queen（Google Trends RSS）
+- **BR**：chicago bulls（Google Trends RSS）
+- **BR**：caleb wilson（Google Trends RSS）
+- **BR**：clippers x grizzlies（Google Trends RSS）
+- **BR**：cooper flagg（Google Trends RSS）
+- **BR**：previsão do tempo santos（Google Trends RSS）
+- **BR**：cartaginés x alajuelense（Google Trends RSS）
+- **SG**：lawsuit（Google Trends RSS）
+- **SG**：data breach（Google Trends RSS）
+- **SG**：kashiwa reysol vs gamba osaka（Google Trends RSS）
+- **SG**：clippers vs grizzlies（Google Trends RSS）
+- **SG**：zidanku silk manuscript returned（Google Trends RSS）
+- **SG**：mavericks vs suns（Google Trends RSS）
+- **SG**：house（Google Trends RSS）
+- **SG**：retirement（Google Trends RSS）
+- **SG**：certificate of entitlement（Google Trends RSS）
+- **SG**：historic snowfall japan travel delays（Google Trends RSS）
 
 搜索热度不是商品销量、购买意向或利润证明，必须人工验证。
 
