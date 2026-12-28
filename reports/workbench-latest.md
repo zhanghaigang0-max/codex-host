@@ -1,51 +1,51 @@
 # AI 工作台｜每日情报
 
-- 生成时间：2026-12-27T07:11:06.893403+00:00
+- 生成时间：2026-12-28T08:05:06.723099+00:00
 
 > 搜索热度不是销量；行情可能延迟。仅供研究，不构成投资建议。本系统不会自动交易、采购或发布商品。
 
 ## 全球商品趋势线索
 
-- **US**：snl tonight host（Google Trends RSS）
-- **US**：california lottery（Google Trends RSS）
-- **US**：seahawks no 6 seed chances（Google Trends RSS）
-- **US**：sicario（Google Trends RSS）
-- **US**：shah rukh khan（Google Trends RSS）
-- **US**：chadwick boseman（Google Trends RSS）
-- **US**：landman season 3（Google Trends RSS）
-- **US**：ben stiller（Google Trends RSS）
-- **US**：kendall jenner（Google Trends RSS）
-- **US**：will smith（Google Trends RSS）
-- **GB**：us storms（Google Trends RSS）
-- **GB**：sky news uk（Google Trends RSS）
-- **GB**：michael rae（Google Trends RSS）
-- **GB**：australia vs new zealand（Google Trends RSS）
-- **GB**：lotto results national lottery results（Google Trends RSS）
-- **GB**：man city punishment（Google Trends RSS）
-- **GB**：cuban military（Google Trends RSS）
-- **GB**：bbcnews（Google Trends RSS）
-- **GB**：deontay wilder（Google Trends RSS）
-- **GB**：h（Google Trends RSS）
-- **BR**：in（Google Trends RSS）
-- **BR**：temperatura são paulo（Google Trends RSS）
-- **BR**：paapa essiedu saiu de harry potter（Google Trends RSS）
-- **BR**：queen（Google Trends RSS）
-- **BR**：chicago bulls（Google Trends RSS）
-- **BR**：caleb wilson（Google Trends RSS）
-- **BR**：clippers x grizzlies（Google Trends RSS）
-- **BR**：cooper flagg（Google Trends RSS）
-- **BR**：previsão do tempo santos（Google Trends RSS）
-- **BR**：cartaginés x alajuelense（Google Trends RSS）
-- **SG**：lawsuit（Google Trends RSS）
-- **SG**：data breach（Google Trends RSS）
-- **SG**：kashiwa reysol vs gamba osaka（Google Trends RSS）
-- **SG**：clippers vs grizzlies（Google Trends RSS）
-- **SG**：zidanku silk manuscript returned（Google Trends RSS）
-- **SG**：mavericks vs suns（Google Trends RSS）
-- **SG**：house（Google Trends RSS）
-- **SG**：retirement（Google Trends RSS）
-- **SG**：certificate of entitlement（Google Trends RSS）
-- **SG**：historic snowfall japan travel delays（Google Trends RSS）
+- **US**：美国 古巴（Google Trends RSS）
+- **US**：nbc（Google Trends RSS）
+- **US**：npr（Google Trends RSS）
+- **US**：new（Google Trends RSS）
+- **US**：msnbc（Google Trends RSS）
+- **US**：san francisco weather（Google Trends RSS）
+- **US**：al jazeera（Google Trends RSS）
+- **US**：polymarket（Google Trends RSS）
+- **US**：when is gta 6 online coming out（Google Trends RSS）
+- **US**：cnn（Google Trends RSS）
+- **GB**：wesley fofana（Google Trends RSS）
+- **GB**：connections hint today（Google Trends RSS）
+- **GB**：bbc presenters leaving（Google Trends RSS）
+- **GB**：pochettino man utd tottenham transfer（Google Trends RSS）
+- **GB**：stephen graham（Google Trends RSS）
+- **GB**：guardian uk（Google Trends RSS）
+- **GB**：ulster volunteer force（Google Trends RSS）
+- **GB**：world news（Google Trends RSS）
+- **GB**：bbc news（Google Trends RSS）
+- **GB**：sky news（Google Trends RSS）
+- **BR**：cuba（Google Trends RSS）
+- **BR**：playstation store（Google Trends RSS）
+- **BR**：brook lopez（Google Trends RSS）
+- **BR**：jaden mcdaniels（Google Trends RSS）
+- **BR**：austin reaves（Google Trends RSS）
+- **BR**：gui santos（Google Trends RSS）
+- **BR**：gsw（Google Trends RSS）
+- **BR**：sorteio lotofácil hoje（Google Trends RSS）
+- **BR**：yaxel lendeborg（Google Trends RSS）
+- **BR**：jonathan kuminga（Google Trends RSS）
+- **SG**：cuba（Google Trends RSS）
+- **SG**：amos yee（Google Trends RSS）
+- **SG**：mount fuji（Google Trends RSS）
+- **SG**：interest（Google Trends RSS）
+- **SG**：scoot sia power bank ban（Google Trends RSS）
+- **SG**：clippers vs 76ers（Google Trends RSS）
+- **SG**：megaspeed（Google Trends RSS）
+- **SG**：cash（Google Trends RSS）
+- **SG**：lakers vs grizzlies（Google Trends RSS）
+- **SG**：组屋（Google Trends RSS）
 
 搜索热度不是商品销量、购买意向或利润证明，必须人工验证。
 
