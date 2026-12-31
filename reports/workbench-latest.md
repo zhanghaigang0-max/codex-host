@@ -1,58 +1,58 @@
 # AI 工作台｜每日情报
 
-- 生成时间：2026-12-30T07:53:36.042625+00:00
+- 生成时间：2026-12-31T07:56:37.504165+00:00
 
 > 搜索热度不是销量；行情可能延迟。仅供研究，不构成投资建议。本系统不会自动交易、采购或发布商品。
 
 ## 全球商品趋势线索
 
-- **US**：miles teller（Google Trends RSS）
-- **US**：stable ronaldo（Google Trends RSS）
-- **US**：vin diesel（Google Trends RSS）
-- **US**：ubisoft（Google Trends RSS）
-- **US**：wendy's（Google Trends RSS）
-- **US**：malin akerman（Google Trends RSS）
-- **US**：911（Google Trends RSS）
-- **US**：countdown nye（Google Trends RSS）
-- **US**：smud power outage（Google Trends RSS）
-- **US**：fresno weather（Google Trends RSS）
-- **GB**：météo（Google Trends RSS）
-- **GB**：mayotte（Google Trends RSS）
-- **GB**：emirates（Google Trends RSS）
-- **GB**：horse racing（Google Trends RSS）
-- **GB**：ralf schumacher（Google Trends RSS）
-- **GB**：world news（Google Trends RSS）
-- **GB**：donnie walsh（Google Trends RSS）
-- **GB**：daily star（Google Trends RSS）
-- **GB**：jonathan haight（Google Trends RSS）
-- **GB**：nba scores（Google Trends RSS）
-- **BR**：e（Google Trends RSS）
-- **BR**：calendário（Google Trends RSS）
-- **BR**：lakers（Google Trends RSS）
-- **BR**：kevin durant（Google Trends RSS）
-- **BR**：dominick barlow（Google Trends RSS）
-- **BR**：lebron james（Google Trends RSS）
-- **BR**：one ui 9.5（Google Trends RSS）
-- **BR**：alerta severo de tempestade（Google Trends RSS）
-- **BR**：larissa góes（Google Trends RSS）
-- **BR**：filme vingadores doutor destino（Google Trends RSS）
-- **SG**：kering ceo（Google Trends RSS）
-- **SG**：回扣（Google Trends RSS）
-- **SG**：bus service 968（Google Trends RSS）
-- **SG**：bomb disposal（Google Trends RSS）
-- **SG**：january 2027 u-save s&cc rebates（Google Trends RSS）
-- **SG**：组屋（Google Trends RSS）
-- **SG**：鸿茅药酒（Google Trends RSS）
-- **SG**：muhamad akmal saleh（Google Trends RSS）
-- **SG**：singapore electricity rates q1 2027（Google Trends RSS）
-- **SG**：jebtsundamba khutuktu（Google Trends RSS）
+- **US**：surgeon（Google Trends RSS）
+- **US**：lake tahoe snow storm（Google Trends RSS）
+- **US**：bar（Google Trends RSS）
+- **US**：alix earle（Google Trends RSS）
+- **US**：hotel（Google Trends RSS）
+- **US**：new year's eve 2027（Google Trends RSS）
+- **US**：market（Google Trends RSS）
+- **US**：ravens vs bengals（Google Trends RSS）
+- **US**：aquaman（Google Trends RSS）
+- **US**：새해 전야（Google Trends RSS）
+- **GB**：dog（Google Trends RSS）
+- **GB**：royal（Google Trends RSS）
+- **GB**：ted lasso（Google Trends RSS）
+- **GB**：accuweather（Google Trends RSS）
+- **GB**：connections hint today（Google Trends RSS）
+- **GB**：norwich city f.c.（Google Trends RSS）
+- **GB**：cryptography（Google Trends RSS）
+- **GB**：steph mcgovern（Google Trends RSS）
+- **GB**：premium bonds（Google Trends RSS）
+- **GB**：itv news inc new year bongs（Google Trends RSS）
+- **BR**：yaxel lendeborg（Google Trends RSS）
+- **BR**：warriors（Google Trends RSS）
+- **BR**：reed sheppard（Google Trends RSS）
+- **BR**：dejounte murray（Google Trends RSS）
+- **BR**：eric dane（Google Trends RSS）
+- **BR**：previsão do tempo pelotas（Google Trends RSS）
+- **BR**：miles bridges（Google Trends RSS）
+- **BR**：golden state warriors（Google Trends RSS）
+- **BR**：jabari smith jr.（Google Trends RSS）
+- **BR**：malevy leons（Google Trends RSS）
+- **SG**：activesg（Google Trends RSS）
+- **SG**：psychology（Google Trends RSS）
+- **SG**：kana shindo（Google Trends RSS）
+- **SG**：jazz vs knicks（Google Trends RSS）
+- **SG**：illegal drug trade（Google Trends RSS）
+- **SG**：ahmad zahid hamidi（Google Trends RSS）
+- **SG**：pakho chau（Google Trends RSS）
+- **SG**：singapore police data breach（Google Trends RSS）
+- **SG**：aaron kwok（Google Trends RSS）
+- **SG**：malaysia myniise app update（Google Trends RSS）
 
 搜索热度不是商品销量、购买意向或利润证明，必须人工验证。
 
 ## 股票与加密货币快照
 
-- **NVDA**：日线值 140.11000061035156；前收 141.85000610351562；时间 2026-12-29T14:30:00+00:00。
-- **QQQ**：日线值 674.719970703125；前收 678.6699829101562；时间 2026-12-29T14:30:00+00:00。
+- **NVDA**：日线值 136.6699981689453；前收 140.11000061035156；时间 2026-12-30T14:30:00+00:00。
+- **QQQ**：日线值 669.6300048828125；前收 674.719970703125；时间 2026-12-30T14:30:00+00:00。
 
 数据异常：
 - BTCUSDT：HTTP Error 451: 
