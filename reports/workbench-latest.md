@@ -1,58 +1,58 @@
 # AI 工作台｜每日情报
 
-- 生成时间：2026-12-31T07:56:37.504165+00:00
+- 生成时间：2027-01-01T08:15:07.218718+00:00
 
 > 搜索热度不是销量；行情可能延迟。仅供研究，不构成投资建议。本系统不会自动交易、采购或发布商品。
 
 ## 全球商品趋势线索
 
-- **US**：surgeon（Google Trends RSS）
-- **US**：lake tahoe snow storm（Google Trends RSS）
-- **US**：bar（Google Trends RSS）
-- **US**：alix earle（Google Trends RSS）
-- **US**：hotel（Google Trends RSS）
-- **US**：new year's eve 2027（Google Trends RSS）
-- **US**：market（Google Trends RSS）
-- **US**：ravens vs bengals（Google Trends RSS）
-- **US**：aquaman（Google Trends RSS）
-- **US**：새해 전야（Google Trends RSS）
-- **GB**：dog（Google Trends RSS）
-- **GB**：royal（Google Trends RSS）
-- **GB**：ted lasso（Google Trends RSS）
-- **GB**：accuweather（Google Trends RSS）
-- **GB**：connections hint today（Google Trends RSS）
-- **GB**：norwich city f.c.（Google Trends RSS）
-- **GB**：cryptography（Google Trends RSS）
-- **GB**：steph mcgovern（Google Trends RSS）
-- **GB**：premium bonds（Google Trends RSS）
-- **GB**：itv news inc new year bongs（Google Trends RSS）
-- **BR**：yaxel lendeborg（Google Trends RSS）
-- **BR**：warriors（Google Trends RSS）
-- **BR**：reed sheppard（Google Trends RSS）
-- **BR**：dejounte murray（Google Trends RSS）
-- **BR**：eric dane（Google Trends RSS）
-- **BR**：previsão do tempo pelotas（Google Trends RSS）
-- **BR**：miles bridges（Google Trends RSS）
-- **BR**：golden state warriors（Google Trends RSS）
-- **BR**：jabari smith jr.（Google Trends RSS）
-- **BR**：malevy leons（Google Trends RSS）
-- **SG**：activesg（Google Trends RSS）
-- **SG**：psychology（Google Trends RSS）
-- **SG**：kana shindo（Google Trends RSS）
-- **SG**：jazz vs knicks（Google Trends RSS）
-- **SG**：illegal drug trade（Google Trends RSS）
-- **SG**：ahmad zahid hamidi（Google Trends RSS）
-- **SG**：pakho chau（Google Trends RSS）
-- **SG**：singapore police data breach（Google Trends RSS）
-- **SG**：aaron kwok（Google Trends RSS）
-- **SG**：malaysia myniise app update（Google Trends RSS）
+- **US**：time count down（Google Trends RSS）
+- **US**：new home（Google Trends RSS）
+- **US**：california new years countdown live（Google Trends RSS）
+- **US**：countries（Google Trends RSS）
+- **US**：margot robbie（Google Trends RSS）
+- **US**：marcin rozalski（Google Trends RSS）
+- **US**：blade（Google Trends RSS）
+- **US**：elle fanning（Google Trends RSS）
+- **US**：ryan gosling（Google Trends RSS）
+- **US**：star wars starfighter（Google Trends RSS）
+- **GB**：καιρόσ（Google Trends RSS）
+- **GB**：is it bad luck to clean on new year's day（Google Trends RSS）
+- **GB**：january（Google Trends RSS）
+- **GB**：world news（Google Trends RSS）
+- **GB**：uk visa policy shifts 2027（Google Trends RSS）
+- **GB**：lotto set for life results（Google Trends RSS）
+- **GB**：r-360 neptune（Google Trends RSS）
+- **GB**：emmerdale emmerdale（Google Trends RSS）
+- **GB**：meteo（Google Trends RSS）
+- **GB**：погода（Google Trends RSS）
+- **BR**：uber（Google Trends RSS）
+- **BR**：a（Google Trends RSS）
+- **BR**：mcdonald's（Google Trends RSS）
+- **BR**：musicas virada 2027（Google Trends RSS）
+- **BR**：mc donalds（Google Trends RSS）
+- **BR**：prefeito de angical do piauí（Google Trends RSS）
+- **BR**：blue praia bar（Google Trends RSS）
+- **BR**：devin booker（Google Trends RSS）
+- **BR**：principe harry（Google Trends RSS）
+- **BR**：carnaval 2027（Google Trends RSS）
+- **SG**：warren buffett（Google Trends RSS）
+- **SG**：kashima antlers vs gamba osaka（Google Trends RSS）
+- **SG**：singapore police veteran tiger rajan（Google Trends RSS）
+- **SG**：imda pick network cyberattack（Google Trends RSS）
+- **SG**：new york time（Google Trends RSS）
+- **SG**：plaud（Google Trends RSS）
+- **SG**：auckland fc vs adelaide united（Google Trends RSS）
+- **SG**：bitcoin（Google Trends RSS）
+- **SG**：anwar ibrahim（Google Trends RSS）
+- **SG**：suns vs knicks（Google Trends RSS）
 
 搜索热度不是商品销量、购买意向或利润证明，必须人工验证。
 
 ## 股票与加密货币快照
 
-- **NVDA**：日线值 136.6699981689453；前收 140.11000061035156；时间 2026-12-30T14:30:00+00:00。
-- **QQQ**：日线值 669.6300048828125；前收 674.719970703125；时间 2026-12-30T14:30:00+00:00。
+- **NVDA**：日线值 134.85000610351562；前收 136.6699981689453；时间 2026-12-31T14:30:00+00:00。
+- **QQQ**：日线值 662.52001953125；前收 669.6300048828125；时间 2026-12-31T14:30:00+00:00。
 
 数据异常：
 - BTCUSDT：HTTP Error 451: 
