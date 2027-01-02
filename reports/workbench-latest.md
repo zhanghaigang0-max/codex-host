@@ -1,51 +1,51 @@
 # AI 工作台｜每日情报
 
-- 生成时间：2027-01-01T08:15:07.218718+00:00
+- 生成时间：2027-01-02T07:43:28.778173+00:00
 
 > 搜索热度不是销量；行情可能延迟。仅供研究，不构成投资建议。本系统不会自动交易、采购或发布商品。
 
 ## 全球商品趋势线索
 
-- **US**：time count down（Google Trends RSS）
-- **US**：new home（Google Trends RSS）
-- **US**：california new years countdown live（Google Trends RSS）
-- **US**：countries（Google Trends RSS）
-- **US**：margot robbie（Google Trends RSS）
-- **US**：marcin rozalski（Google Trends RSS）
-- **US**：blade（Google Trends RSS）
-- **US**：elle fanning（Google Trends RSS）
-- **US**：ryan gosling（Google Trends RSS）
-- **US**：star wars starfighter（Google Trends RSS）
-- **GB**：καιρόσ（Google Trends RSS）
-- **GB**：is it bad luck to clean on new year's day（Google Trends RSS）
-- **GB**：january（Google Trends RSS）
-- **GB**：world news（Google Trends RSS）
-- **GB**：uk visa policy shifts 2027（Google Trends RSS）
-- **GB**：lotto set for life results（Google Trends RSS）
-- **GB**：r-360 neptune（Google Trends RSS）
-- **GB**：emmerdale emmerdale（Google Trends RSS）
-- **GB**：meteo（Google Trends RSS）
-- **GB**：погода（Google Trends RSS）
-- **BR**：uber（Google Trends RSS）
-- **BR**：a（Google Trends RSS）
-- **BR**：mcdonald's（Google Trends RSS）
-- **BR**：musicas virada 2027（Google Trends RSS）
-- **BR**：mc donalds（Google Trends RSS）
-- **BR**：prefeito de angical do piauí（Google Trends RSS）
-- **BR**：blue praia bar（Google Trends RSS）
-- **BR**：devin booker（Google Trends RSS）
-- **BR**：principe harry（Google Trends RSS）
-- **BR**：carnaval 2027（Google Trends RSS）
-- **SG**：warren buffett（Google Trends RSS）
-- **SG**：kashima antlers vs gamba osaka（Google Trends RSS）
-- **SG**：singapore police veteran tiger rajan（Google Trends RSS）
-- **SG**：imda pick network cyberattack（Google Trends RSS）
-- **SG**：new york time（Google Trends RSS）
-- **SG**：plaud（Google Trends RSS）
-- **SG**：auckland fc vs adelaide united（Google Trends RSS）
-- **SG**：bitcoin（Google Trends RSS）
-- **SG**：anwar ibrahim（Google Trends RSS）
-- **SG**：suns vs knicks（Google Trends RSS）
+- **US**：doomsday leaked in hd（Google Trends RSS）
+- **US**：cairns taipans（Google Trends RSS）
+- **US**：lil durk（Google Trends RSS）
+- **US**：maria timofeeva（Google Trends RSS）
+- **US**：joseph baena（Google Trends RSS）
+- **US**：cuban drones（Google Trends RSS）
+- **US**：mortgage loan rates today（Google Trends RSS）
+- **US**：how many episodes in season 3 of p valley（Google Trends RSS）
+- **US**：iphone 20（Google Trends RSS）
+- **US**：oklahoma vs wisconsin prediction（Google Trends RSS）
+- **GB**：the guardian（Google Trends RSS）
+- **GB**：michelle randolph（Google Trends RSS）
+- **GB**：doha airport（Google Trends RSS）
+- **GB**：doha（Google Trends RSS）
+- **GB**：suffolk police new year calls（Google Trends RSS）
+- **GB**：oil price today（Google Trends RSS）
+- **GB**：bbc nees（Google Trends RSS）
+- **GB**：greater manchester police（Google Trends RSS）
+- **GB**：singapore airlines（Google Trends RSS）
+- **GB**：park bo young（Google Trends RSS）
+- **BR**：wellington phoenix x newcastle jets（Google Trends RSS）
+- **BR**：tom brady（Google Trends RSS）
+- **BR**：a noite estrelada（Google Trends RSS）
+- **BR**：lebron james（Google Trends RSS）
+- **BR**：joel embiid（Google Trends RSS）
+- **BR**：santi aldama（Google Trends RSS）
+- **BR**：zaccharie risacher（Google Trends RSS）
+- **BR**：marcus sasser（Google Trends RSS）
+- **BR**：tyler herro（Google Trends RSS）
+- **BR**：dean wade（Google Trends RSS）
+- **SG**：lawrence wong（Google Trends RSS）
+- **SG**：ex husband（Google Trends RSS）
+- **SG**：max verstappen（Google Trends RSS）
+- **SG**：储蓄银行（Google Trends RSS）
+- **SG**：little professors learning centre pte. ltd.（Google Trends RSS）
+- **SG**：wellington phoenix vs newcastle jets（Google Trends RSS）
+- **SG**：upcoming 2027 cars singapore（Google Trends RSS）
+- **SG**：jazz vs celtics（Google Trends RSS）
+- **SG**：emirates（Google Trends RSS）
+- **SG**：dubai（Google Trends RSS）
 
 搜索热度不是商品销量、购买意向或利润证明，必须人工验证。
 
